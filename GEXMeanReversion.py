@@ -16,8 +16,8 @@ green = "\033[32m"
 blue = "\033[34m"
 
 
-API_KEY = "PKWSO3J44J5XNRV4N2B7LISHCN"
-API_SECRET = "ZPfES9YxHZuQHFMm15wo2Wc69Ks9rd5mtCwzj8ECCDH"
+API_KEY = os.environ["ALPACA_API_KEY"]
+API_SECRET = os.environ["ALPACA_SECRET_KEY"]
 client = TradingClient(API_KEY, API_SECRET, paper=True)
 print("Connected to Alpaca account:")
 account = client.get_account()
